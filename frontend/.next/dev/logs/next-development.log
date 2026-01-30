@@ -1,0 +1,622 @@
+[00:00:03.073] Server  LOG      ✓ Ready in 1943ms
+[00:00:06.150] Server  LOG      ○ Compiling /tools/budget-tracker ...
+[00:00:10.574] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:11.911] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:11.911] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/tools/budget-tracker","route":"/tools/budget-tracker"}
+[00:00:11.911] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769774920624}
+[00:00:14.510] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:14.834] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:14.834] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:14.834] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769774924296}
+[00:00:17.047] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769774926508}
+[00:00:19.415] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769774928870}
+[00:00:25.890] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769774935355}
+[00:00:27.683] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769774937147}
+[00:00:32.408] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769774941873}
+[00:05:42.376] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:42.962] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:05:42.962] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/tools/to-do-list","route":"/tools/to-do-list"}
+[00:05:42.962] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775252425}
+[00:05:43.878] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775253318}
+[00:05:48.351] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775257800}
+[00:05:51.316] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775260775}
+[00:07:34.520] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./frontend/contexts/auth-context.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:07:34.982] Server  LOG      ✓ Compiled in 164ms
+[00:07:35.324] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:36.912] Browser LOG     [Auth] Checking auth, token exists: true
+[00:07:36.912] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:07:36.912] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/tools/to-do-list","route":"/tools/to-do-list"}
+[00:07:36.912] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775365513}
+[00:07:36.912] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:07:36.912] Browser LOG     [Auth] Removing invalid token
+[00:08:48.958] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775438415}
+[00:08:50.734] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775440194}
+[00:09:19.618] Browser LOG     [Auth] Attempting signup for: siddhi@gmail.com
+[00:09:20.603] Browser LOG     [Auth] Signup response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NTQ3MCwianRpIjoiMjAwZGE3MGItM2U4OS00NmM0LTk2NjMtZWMxMDQyNTM2ZTFmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NTQ3MCwiY3NyZiI6ImFhMWUxNGExLTgyYTgtNGExYi05NGI3LTllYTBhNjI1YmExYSIsImV4cCI6MTc2OTg2MTg3MH0.j6D0maAFy6PQ66mP_2IM4HBgyCzLSWw22Inwxh8g8BE","message":"User created successfully","user":{"created_at":"2026-01-30T12:17:50.043927","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":201}
+[00:09:20.604] Browser LOG     [Auth] Storing token after signup: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NTQ3MCwianRpIjoiMjAwZGE3MGItM2U4OS00NmM0LTk2NjMtZWMxMDQyNTM2ZTFmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NTQ3MCwiY3NyZiI6ImFhMWUxNGExLTgyYTgtNGExYi05NGI3LTllYTBhNjI1YmExYSIsImV4cCI6MTc2OTg2MTg3MH0.j6D0maAFy6PQ66mP_2IM4HBgyCzLSWw22Inwxh8g8BE
+[00:09:21.749] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775471179}
+[00:09:27.723] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:09:28.433] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NTQ3NywianRpIjoiYjc2MzRmYTAtZGUxNy00OGNiLTg3YTUtNzRlNDZjOTQ0OTM1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NTQ3NywiY3NyZiI6ImEzYTI3ZGEyLWNlMjMtNDg0Zi1iZTk0LTIwZWQ5MWRkMTljOSIsImV4cCI6MTc2OTg2MTg3N30.W70Np8PXI9vGmrLZkt6KK7dNAhyOALiqBi_iA5AxX-c","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:09:28.434] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NTQ3NywianRpIjoiYjc2MzRmYTAtZGUxNy00OGNiLTg3YTUtNzRlNDZjOTQ0OTM1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NTQ3NywiY3NyZiI6ImEzYTI3ZGEyLWNlMjMtNDg0Zi1iZTk0LTIwZWQ5MWRkMTljOSIsImV4cCI6MTc2OTg2MTg3N30.W70Np8PXI9vGmrLZkt6KK7dNAhyOALiqBi_iA5AxX-c
+[00:09:31.208] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775479699}
+[00:11:26.901] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775596366}
+[00:15:54.072] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769775862105}
+[00:18:27.374] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:59.451] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:59.968] Browser LOG     [Auth] Checking auth, token exists: true
+[00:18:59.968] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:59.968] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:59.968] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776049326}
+[00:19:00.911] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:19:00.911] Browser LOG     [Auth] Removing invalid token
+[00:19:02.371] Server  LOG      ✓ Compiled in 500ms
+[00:19:04.316] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:05.783] Browser LOG     [Auth] Checking auth, token exists: false
+[00:19:05.783] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:19:05.783] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:19:05.783] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776054515}
+[00:19:51.208] Server  LOG      ✓ Compiled in 1425ms
+[00:20:02.047] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./frontend/contexts/auth-context.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:20:02.714] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:03.920] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:03.920] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:20:03.921] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776112470}
+[00:21:10.643] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./frontend/contexts/auth-context.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:21:11.242] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:11.920] Browser LOG     [Auth] Checking auth, token exists: false
+[00:21:11.920] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:11.920] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:21:11.920] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776180954}
+[00:23:16.428] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./frontend/components/header.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:23:16.683] Server  ERROR   C:\Users\there\OneDrive\Desktop\Rivaah_Wedding_Management_Website-main\frontend\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:23:16.689] Server  ERROR    ⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+[00:23:16.943] Server  ERROR   C:\Users\there\OneDrive\Desktop\Rivaah_Wedding_Management_Website-main\frontend\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:23:16.945] Server  ERROR    ⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+[00:23:17.222] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:17.921] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Home`.
+[00:23:23.798] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:24.921] Browser LOG     [Auth] Checking auth, token exists: false
+[00:23:24.921] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:23:24.921] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:23:24.921] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776313439}
+[00:23:29.180] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:29.382] Browser LOG     [Auth] Checking auth, token exists: false
+[00:23:29.382] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:23:29.382] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:23:29.382] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776318851}
+[00:23:30.792] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776320259}
+[00:23:32.118] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:23:33.085] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjMyMiwianRpIjoiY2VhNWRiMDUtMzQxMi00NTVkLWI0ZDgtYzBjMmE0Mjk2MjQzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjMyMiwiY3NyZiI6ImRmNzRiYzM0LTFlNmQtNGRmYS1iYzFiLTExYTY3ZGMzY2E1MiIsImV4cCI6MTc2OTg2MjcyMn0.DTQweBxf7ym6G3-eXmgL2fmKLc4SMWmTrLj6b_LG51E","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:23:33.085] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjMyMiwianRpIjoiY2VhNWRiMDUtMzQxMi00NTVkLWI0ZDgtYzBjMmE0Mjk2MjQzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjMyMiwiY3NyZiI6ImRmNzRiYzM0LTFlNmQtNGRmYS1iYzFiLTExYTY3ZGMzY2E1MiIsImV4cCI6MTc2OTg2MjcyMn0.DTQweBxf7ym6G3-eXmgL2fmKLc4SMWmTrLj6b_LG51E
+[00:23:34.159] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776323625}
+[00:23:41.699] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:41.867] Browser LOG     [Auth] Checking auth, token exists: true
+[00:23:41.867] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:23:41.867] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/profile","route":"/profile"}
+[00:23:41.867] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/profile color: rgb(120, 120, 120) color: inherit {"dp":"/profile","o":"http://localhost:3000/profile","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776331326}
+[00:23:42.160] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:23:42.160] Browser LOG     [Auth] Removing invalid token
+[00:23:43.168] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:43.349] Browser LOG     [Auth] Checking auth, token exists: false
+[00:23:43.349] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:23:43.349] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:23:43.349] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776332806}
+[00:23:45.110] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776334575}
+[00:23:46.797] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776336264}
+[00:23:48.619] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:23:49.324] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjMzOCwianRpIjoiZjc5YjlkODEtYjc3NC00NTFhLTgzMzQtZjQ2ZGE0MjcxZDViIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjMzOCwiY3NyZiI6IjUwMDUyNzQwLWYzY2YtNDY0OC04YTAwLTQ3NmZkOTBjZmRjMSIsImV4cCI6MTc2OTg2MjczOH0.rDVvVyduIotrkUHuB07BhqTiIH_8p-2m79DuN2DqelI","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:23:49.324] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjMzOCwianRpIjoiZjc5YjlkODEtYjc3NC00NTFhLTgzMzQtZjQ2ZGE0MjcxZDViIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjMzOCwiY3NyZiI6IjUwMDUyNzQwLWYzY2YtNDY0OC04YTAwLTQ3NmZkOTBjZmRjMSIsImV4cCI6MTc2OTg2MjczOH0.rDVvVyduIotrkUHuB07BhqTiIH_8p-2m79DuN2DqelI
+[00:23:50.399] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776339854}
+[00:23:52.707] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776342171}
+[00:24:06.732] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776356196}
+[00:25:26.706] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:27.930] Browser LOG     [Auth] Checking auth, token exists: true
+[00:25:27.930] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:25:27.930] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/tools/to-do-list","route":"/tools/to-do-list"}
+[00:25:27.930] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776436635}
+[00:25:27.930] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:25:27.930] Browser LOG     [Auth] Removing invalid token
+[00:27:10.080] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776539468}
+[00:27:11.359] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:27:12.772] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjU0MiwianRpIjoiMGI1MjVkOGItN2YzNC00NGY2LWJjNTktMjUxMzgyODA1YTE3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjU0MiwiY3NyZiI6IjFlODEyMDJhLWJiMmUtNDQ2ZS1hMGM1LTJjYmY3NjQzNDZhYyIsImV4cCI6MTc2OTg2Mjk0Mn0.qStyrkQeTm6w_6FapB6CfaMokCFCzj5vnB9VHbTt__Q","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:27:12.772] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjU0MiwianRpIjoiMGI1MjVkOGItN2YzNC00NGY2LWJjNTktMjUxMzgyODA1YTE3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjU0MiwiY3NyZiI6IjFlODEyMDJhLWJiMmUtNDQ2ZS1hMGM1LTJjYmY3NjQzNDZhYyIsImV4cCI6MTc2OTg2Mjk0Mn0.qStyrkQeTm6w_6FapB6CfaMokCFCzj5vnB9VHbTt__Q
+[00:27:14.281] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776543726}
+[00:27:18.648] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776548083}
+[00:27:47.458] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776576911}
+[00:31:04.535] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776773988}
+[00:33:00.190] Server  LOG      ✓ Compiled in 198ms
+[00:33:07.320] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:07.878] Browser LOG     [Auth] Checking auth, token exists: true
+[00:33:07.991] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:33:07.991] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:33:07.991] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776897455}
+[00:33:08.213] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:33:08.213] Browser LOG     [Auth] Removing invalid token
+[00:33:08.760] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776898219}
+[00:33:10.074] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:33:10.789] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjkwMCwianRpIjoiMWE4MzJkZTYtNDUwZi00NDMyLWFjMTQtMGM3YmU0Y2E1NjlmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjkwMCwiY3NyZiI6ImMyOGU4N2JkLWEzNzAtNDM1MC04ZjMwLTNkZThmZTM1Y2FkNyIsImV4cCI6MTc2OTg2MzMwMH0._6P8ZnBDEaZpuSyzqONannCKIwTUjAEoAjkthnM5nRc","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:33:10.789] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjkwMCwianRpIjoiMWE4MzJkZTYtNDUwZi00NDMyLWFjMTQtMGM3YmU0Y2E1NjlmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjkwMCwiY3NyZiI6ImMyOGU4N2JkLWEzNzAtNDM1MC04ZjMwLTNkZThmZTM1Y2FkNyIsImV4cCI6MTc2OTg2MzMwMH0._6P8ZnBDEaZpuSyzqONannCKIwTUjAEoAjkthnM5nRc
+[00:33:11.906] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776901370}
+[00:34:21.580] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./frontend/lib/api.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:34:22.036] Server  LOG      ✓ Compiled in 124ms
+[00:34:22.454] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:22.908] Browser LOG     [Auth] Checking auth, token exists: true
+[00:34:22.908] Browser LOG     [v0] API Request: /api/auth/me
+[00:34:22.908] Browser LOG     [v0] Token exists: true
+[00:34:22.908] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:34:22.908] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NjkwMCwianRpIjoiMWE4MzJkZTYtNDUwZi00NDMyLWFjMTQtMGM3YmU0Y2E1NjlmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NjkwMCwiY3NyZiI6ImMyOGU4N2JkLWEzNzAtNDM1MC04ZjMwLTNkZThmZTM1Y2FkNyIsImV4cCI6MTc2OTg2MzMwMH0._6P8ZnBDEaZpuSyzqONannCKIwTUjAEoAjkthnM5nRc","Content-Type":"application/json"}
+[00:34:22.908] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:34:22.908] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:34:22.908] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769776972102}
+[00:34:23.919] Browser LOG     [v0] Response status: 401
+[00:34:23.919] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:34:23.919] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:34:23.919] Browser LOG     [Auth] Removing invalid token
+[00:35:10.170] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:10.373] Browser LOG     [Auth] Checking auth, token exists: false
+[00:35:10.373] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:35:10.373] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:35:10.373] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777019828}
+[00:35:27.468] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777036932}
+[00:35:28.467] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:35:28.467] Browser LOG     [v0] API Request: /api/auth/login
+[00:35:28.467] Browser LOG     [v0] Token exists: false
+[00:35:28.467] Browser LOG     [v0] Token value (first 50 chars): undefined
+[00:35:28.468] Browser LOG     [v0] Request headers: {"Content-Type":"application/json"}
+[00:35:29.434] Browser LOG     [v0] Response status: 200
+[00:35:29.434] Browser LOG     [v0] Response data: {"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}}
+[00:35:29.434] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:35:29.434] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA
+[00:35:30.555] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777040017}
+[00:35:33.526] Browser LOG     [v0] API Request: /api/budgets/settings
+[00:35:33.526] Browser LOG     [v0] Token exists: true
+[00:35:33.526] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:33.526] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:33.526] Browser LOG     [v0] API Request: /api/budgets/settings
+[00:35:33.526] Browser LOG     [v0] Token exists: true
+[00:35:33.526] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:33.526] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:33.526] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777042929}
+[00:35:33.790] Browser LOG     [v0] Response status: 401
+[00:35:33.790] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:33.790] Browser LOG     [v0] API Request: /api/budgets/items
+[00:35:33.790] Browser LOG     [v0] Token exists: true
+[00:35:33.790] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:33.790] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:34.037] Browser LOG     [v0] Response status: 401
+[00:35:34.037] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:34.037] Browser LOG     [v0] API Request: /api/budgets/items
+[00:35:34.037] Browser LOG     [v0] Token exists: true
+[00:35:34.037] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:34.037] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:34.409] Browser LOG     [v0] Response status: 401
+[00:35:34.409] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:34.409] Browser LOG     [v0] Response status: 401
+[00:35:34.409] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:36.426] Browser LOG     [v0] API Request: /api/tasks
+[00:35:36.426] Browser LOG     [v0] Token exists: true
+[00:35:36.426] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:36.426] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:36.426] Browser LOG     [v0] API Request: /api/tasks
+[00:35:36.426] Browser LOG     [v0] Token exists: true
+[00:35:36.426] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:36.426] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:36.426] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777045874}
+[00:35:36.725] Browser LOG     [v0] Response status: 401
+[00:35:36.725] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:36.990] Browser LOG     [v0] Response status: 401
+[00:35:36.990] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:42.772] Browser LOG     [v0] API Request: /api/tasks
+[00:35:42.772] Browser LOG     [v0] Token exists: true
+[00:35:42.772] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:42.772] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:43.094] Browser LOG     [v0] Response status: 401
+[00:35:43.094] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:44.794] Browser LOG     [v0] API Request: /api/tasks
+[00:35:44.794] Browser LOG     [v0] Token exists: true
+[00:35:44.794] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:44.794] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:44.794] Browser LOG     [v0] Response status: 401
+[00:35:44.794] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:45.467] Browser LOG     [v0] API Request: /api/tasks
+[00:35:45.467] Browser LOG     [v0] Token exists: true
+[00:35:45.467] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:45.467] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:45.774] Browser LOG     [v0] Response status: 401
+[00:35:45.774] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:47.608] Browser LOG     [v0] API Request: /api/tasks
+[00:35:47.608] Browser LOG     [v0] Token exists: true
+[00:35:47.608] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:47.608] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:47.608] Browser LOG     [v0] Response status: 401
+[00:35:47.608] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:48.094] Browser LOG     [v0] API Request: /api/tasks
+[00:35:48.094] Browser LOG     [v0] Token exists: true
+[00:35:48.095] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:48.095] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:48.668] Browser LOG     [v0] Response status: 401
+[00:35:48.668] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:56.417] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:56.955] Browser LOG     [Auth] Checking auth, token exists: true
+[00:35:56.956] Browser LOG     [v0] API Request: /api/auth/me
+[00:35:56.956] Browser LOG     [v0] Token exists: true
+[00:35:56.956] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:35:56.956] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzAzOCwianRpIjoiNjFmYzBjZmItMzJhMi00MmUxLTg2ZGItNGU1MWM5YjQyYzMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzAzOCwiY3NyZiI6ImIzNWU2Yzc4LWM0ZWItNDgzZi05MDcyLTU4ODZjYjk1NzJmYSIsImV4cCI6MTc2OTg2MzQzOH0.p5yir36O6NTunVvAfZteX8KQXl5BL7NzAgTLBymNYrA","Content-Type":"application/json"}
+[00:35:56.956] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:35:56.956] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/tools/to-do-list","route":"/tools/to-do-list"}
+[00:35:56.956] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777066423}
+[00:35:57.272] Browser LOG     [v0] Response status: 401
+[00:35:57.272] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:35:57.272] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:35:57.272] Browser LOG     [Auth] Removing invalid token
+[00:35:59.606] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777069066}
+[00:36:01.939] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:36:01.939] Browser LOG     [v0] API Request: /api/auth/login
+[00:36:01.939] Browser LOG     [v0] Token exists: false
+[00:36:01.939] Browser LOG     [v0] Token value (first 50 chars): undefined
+[00:36:01.939] Browser LOG     [v0] Request headers: {"Content-Type":"application/json"}
+[00:36:02.663] Browser LOG     [v0] Response status: 200
+[00:36:02.664] Browser LOG     [v0] Response data: {"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzA3MiwianRpIjoiNGIwZmQ4NzktMjFmZi00MTJiLWIxMTQtMGZiMmJjOWJiN2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzA3MiwiY3NyZiI6ImEyZDU3MGEzLTYwYzMtNDdhYi05ZjgxLTUxYTU4MDFkYWFmMiIsImV4cCI6MTc2OTg2MzQ3Mn0.Cjca56FBAGN28vuQjdD-2LKk99Nf-fXwmUhjH8vnfRA","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}}
+[00:36:02.664] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzA3MiwianRpIjoiNGIwZmQ4NzktMjFmZi00MTJiLWIxMTQtMGZiMmJjOWJiN2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzA3MiwiY3NyZiI6ImEyZDU3MGEzLTYwYzMtNDdhYi05ZjgxLTUxYTU4MDFkYWFmMiIsImV4cCI6MTc2OTg2MzQ3Mn0.Cjca56FBAGN28vuQjdD-2LKk99Nf-fXwmUhjH8vnfRA","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:36:02.664] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzA3MiwianRpIjoiNGIwZmQ4NzktMjFmZi00MTJiLWIxMTQtMGZiMmJjOWJiN2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzA3MiwiY3NyZiI6ImEyZDU3MGEzLTYwYzMtNDdhYi05ZjgxLTUxYTU4MDFkYWFmMiIsImV4cCI6MTc2OTg2MzQ3Mn0.Cjca56FBAGN28vuQjdD-2LKk99Nf-fXwmUhjH8vnfRA
+[00:36:03.814] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777073277}
+[00:36:12.905] Browser LOG     [v0] API Request: /api/tasks
+[00:36:12.905] Browser LOG     [v0] Token exists: true
+[00:36:12.905] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:36:12.905] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzA3MiwianRpIjoiNGIwZmQ4NzktMjFmZi00MTJiLWIxMTQtMGZiMmJjOWJiN2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzA3MiwiY3NyZiI6ImEyZDU3MGEzLTYwYzMtNDdhYi05ZjgxLTUxYTU4MDFkYWFmMiIsImV4cCI6MTc2OTg2MzQ3Mn0.Cjca56FBAGN28vuQjdD-2LKk99Nf-fXwmUhjH8vnfRA","Content-Type":"application/json"}
+[00:36:12.905] Browser LOG     [v0] API Request: /api/tasks
+[00:36:12.905] Browser LOG     [v0] Token exists: true
+[00:36:12.905] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:36:12.905] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzA3MiwianRpIjoiNGIwZmQ4NzktMjFmZi00MTJiLWIxMTQtMGZiMmJjOWJiN2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzA3MiwiY3NyZiI6ImEyZDU3MGEzLTYwYzMtNDdhYi05ZjgxLTUxYTU4MDFkYWFmMiIsImV4cCI6MTc2OTg2MzQ3Mn0.Cjca56FBAGN28vuQjdD-2LKk99Nf-fXwmUhjH8vnfRA","Content-Type":"application/json"}
+[00:36:12.905] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777082342}
+[00:36:13.503] Browser LOG     [v0] Response status: 401
+[00:36:13.503] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:36:13.503] Browser LOG     [v0] Response status: 401
+[00:36:13.503] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:36:18.118] Browser LOG     [v0] API Request: /api/tasks
+[00:36:18.118] Browser LOG     [v0] Token exists: true
+[00:36:18.118] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:36:18.118] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzA3MiwianRpIjoiNGIwZmQ4NzktMjFmZi00MTJiLWIxMTQtMGZiMmJjOWJiN2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzA3MiwiY3NyZiI6ImEyZDU3MGEzLTYwYzMtNDdhYi05ZjgxLTUxYTU4MDFkYWFmMiIsImV4cCI6MTc2OTg2MzQ3Mn0.Cjca56FBAGN28vuQjdD-2LKk99Nf-fXwmUhjH8vnfRA","Content-Type":"application/json"}
+[00:36:18.118] Browser LOG     [v0] Response status: 401
+[00:36:18.118] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:37:57.996] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:37:58.581] Browser LOG     [Auth] Checking auth, token exists: true
+[00:37:58.581] Browser LOG     [v0] API Request: /api/auth/me
+[00:37:58.581] Browser LOG     [v0] Token exists: true
+[00:37:58.581] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:37:58.581] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzA3MiwianRpIjoiNGIwZmQ4NzktMjFmZi00MTJiLWIxMTQtMGZiMmJjOWJiN2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzA3MiwiY3NyZiI6ImEyZDU3MGEzLTYwYzMtNDdhYi05ZjgxLTUxYTU4MDFkYWFmMiIsImV4cCI6MTc2OTg2MzQ3Mn0.Cjca56FBAGN28vuQjdD-2LKk99Nf-fXwmUhjH8vnfRA","Content-Type":"application/json"}
+[00:37:58.824] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:37:58.824] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/tools/to-do-list","route":"/tools/to-do-list"}
+[00:37:58.824] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777188154}
+[00:37:59.318] Browser LOG     [v0] Response status: 401
+[00:37:59.318] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:37:59.318] Browser LOG     [Auth] getMe response: {"error":"Invalid token","status":401}
+[00:37:59.318] Browser LOG     [Auth] Removing invalid token
+[00:38:00.107] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777189207}
+[00:38:02.762] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777191366}
+[00:38:04.072] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:38:04.072] Browser LOG     [v0] API Request: /api/auth/login
+[00:38:04.072] Browser LOG     [v0] Token exists: false
+[00:38:04.072] Browser LOG     [v0] Token value (first 50 chars): undefined
+[00:38:04.072] Browser LOG     [v0] Request headers: {"Content-Type":"application/json"}
+[00:38:04.890] Browser LOG     [v0] Response status: 200
+[00:38:04.890] Browser LOG     [v0] Response data: {"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzE5NCwianRpIjoiYjQ5NGNjOTMtYmQ3NS00NDM3LWE3ODItNmVjNzJkNmNmMGNhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzE5NCwiY3NyZiI6ImI1NTNmNTA4LWJlNzQtNGJhYi04M2I1LWJmZTNlYzliZTlhOSIsImV4cCI6MTc2OTg2MzU5NH0.sddoS7tfWh1Ii2z-hnR8-Ec4KG3yTcdvuwDMN7Jk_Ow","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}}
+[00:38:04.890] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzE5NCwianRpIjoiYjQ5NGNjOTMtYmQ3NS00NDM3LWE3ODItNmVjNzJkNmNmMGNhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzE5NCwiY3NyZiI6ImI1NTNmNTA4LWJlNzQtNGJhYi04M2I1LWJmZTNlYzliZTlhOSIsImV4cCI6MTc2OTg2MzU5NH0.sddoS7tfWh1Ii2z-hnR8-Ec4KG3yTcdvuwDMN7Jk_Ow","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:38:04.890] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzE5NCwianRpIjoiYjQ5NGNjOTMtYmQ3NS00NDM3LWE3ODItNmVjNzJkNmNmMGNhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzE5NCwiY3NyZiI6ImI1NTNmNTA4LWJlNzQtNGJhYi04M2I1LWJmZTNlYzliZTlhOSIsImV4cCI6MTc2OTg2MzU5NH0.sddoS7tfWh1Ii2z-hnR8-Ec4KG3yTcdvuwDMN7Jk_Ow
+[00:38:06.053] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777195513}
+[00:38:08.856] Browser LOG     [v0] API Request: /api/tasks
+[00:38:08.856] Browser LOG     [v0] Token exists: true
+[00:38:08.856] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:38:08.856] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzE5NCwianRpIjoiYjQ5NGNjOTMtYmQ3NS00NDM3LWE3ODItNmVjNzJkNmNmMGNhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzE5NCwiY3NyZiI6ImI1NTNmNTA4LWJlNzQtNGJhYi04M2I1LWJmZTNlYzliZTlhOSIsImV4cCI6MTc2OTg2MzU5NH0.sddoS7tfWh1Ii2z-hnR8-Ec4KG3yTcdvuwDMN7Jk_Ow","Content-Type":"application/json"}
+[00:38:08.856] Browser LOG     [v0] API Request: /api/tasks
+[00:38:08.856] Browser LOG     [v0] Token exists: true
+[00:38:08.856] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:38:08.856] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzE5NCwianRpIjoiYjQ5NGNjOTMtYmQ3NS00NDM3LWE3ODItNmVjNzJkNmNmMGNhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzE5NCwiY3NyZiI6ImI1NTNmNTA4LWJlNzQtNGJhYi04M2I1LWJmZTNlYzliZTlhOSIsImV4cCI6MTc2OTg2MzU5NH0.sddoS7tfWh1Ii2z-hnR8-Ec4KG3yTcdvuwDMN7Jk_Ow","Content-Type":"application/json"}
+[00:38:08.856] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777198307}
+[00:38:09.158] Browser LOG     [v0] Response status: 401
+[00:38:09.158] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:38:09.410] Browser LOG     [v0] Response status: 401
+[00:38:09.410] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:38:11.165] Browser LOG     [v0] API Request: /api/tasks
+[00:38:11.166] Browser LOG     [v0] Token exists: true
+[00:38:11.166] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:38:11.166] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzE5NCwianRpIjoiYjQ5NGNjOTMtYmQ3NS00NDM3LWE3ODItNmVjNzJkNmNmMGNhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzE5NCwiY3NyZiI6ImI1NTNmNTA4LWJlNzQtNGJhYi04M2I1LWJmZTNlYzliZTlhOSIsImV4cCI6MTc2OTg2MzU5NH0.sddoS7tfWh1Ii2z-hnR8-Ec4KG3yTcdvuwDMN7Jk_Ow","Content-Type":"application/json"}
+[00:38:11.166] Browser LOG     [v0] Response status: 401
+[00:38:11.166] Browser LOG     [v0] Response data: {"error":"Invalid token","message":"Subject must be a string"}
+[00:45:27.156] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:45:27.841] Browser LOG     [Auth] Checking auth, token exists: true
+[00:45:27.841] Browser LOG     [v0] API Request: /api/auth/me
+[00:45:27.841] Browser LOG     [v0] Token exists: true
+[00:45:27.841] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:45:27.841] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzE5NCwianRpIjoiYjQ5NGNjOTMtYmQ3NS00NDM3LWE3ODItNmVjNzJkNmNmMGNhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsImVtYWlsIjoic2lkZGhpQGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIn0sIm5iZiI6MTc2OTc3NzE5NCwiY3NyZiI6ImI1NTNmNTA4LWJlNzQtNGJhYi04M2I1LWJmZTNlYzliZTlhOSIsImV4cCI6MTc2OTg2MzU5NH0.sddoS7tfWh1Ii2z-hnR8-Ec4KG3yTcdvuwDMN7Jk_Ow","Content-Type":"application/json"}
+[00:45:27.841] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:45:27.841] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/tools/to-do-list","route":"/tools/to-do-list"}
+[00:45:27.841] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777637301}
+[00:45:30.913] Browser LOG     [v0] Request error: {}
+[00:45:30.913] Browser LOG     [Auth] getMe response: {"error":"Failed to fetch","status":0}
+[00:45:30.913] Browser LOG     [Auth] Removing invalid token
+[00:46:10.497] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777679963}
+[00:46:13.986] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777683436}
+[00:46:15.367] Browser LOG     [Auth] Attempting login for: siddhi@gmail.com
+[00:46:15.368] Browser LOG     [v0] API Request: /api/auth/login
+[00:46:15.368] Browser LOG     [v0] Token exists: false
+[00:46:15.368] Browser LOG     [v0] Token value (first 50 chars): undefined
+[00:46:15.368] Browser LOG     [v0] Request headers: {"Content-Type":"application/json"}
+[00:46:16.444] Browser LOG     [v0] Response status: 200
+[00:46:16.444] Browser LOG     [v0] Response data: {"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}}
+[00:46:16.444] Browser LOG     [Auth] Login response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","message":"Login successful","user":{"created_at":"2026-01-30T12:17:50.043000","email":"siddhi@gmail.com","id":"697ca16ed90864e264c61090","name":"siddhi","role":"user"}},"status":200}
+[00:46:16.444] Browser LOG     [Auth] Storing token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk
+[00:46:17.615] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777687066}
+[00:46:20.856] Browser LOG     [v0] API Request: /api/tasks
+[00:46:20.856] Browser LOG     [v0] Token exists: true
+[00:46:20.857] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:20.857] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:20.857] Browser LOG     [v0] API Request: /api/tasks
+[00:46:20.857] Browser LOG     [v0] Token exists: true
+[00:46:20.857] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:20.857] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:20.857] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777690305}
+[00:46:21.174] Browser LOG     [v0] Response status: 200
+[00:46:21.174] Browser LOG     [v0] Response data: {"tasks":[]}
+[00:46:21.439] Browser LOG     [v0] Response status: 200
+[00:46:21.439] Browser LOG     [v0] Response data: {"tasks":[]}
+[00:46:26.975] Browser LOG     [v0] API Request: /api/tasks
+[00:46:26.975] Browser LOG     [v0] Token exists: true
+[00:46:26.975] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:26.975] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:27.740] Browser LOG     [v0] Response status: 201
+[00:46:27.740] Browser LOG     [v0] Response data: {"message":"Task created successfully","task":{"completed":false,"created_at":"2026-01-30T12:54:56.888786","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:54:56.888786","user_id":"697ca16ed90864e264c61090"}}
+[00:46:31.782] Browser LOG     [v0] API Request: /api/tasks/697caa20b0376386baeccbd0
+[00:46:31.782] Browser LOG     [v0] Token exists: true
+[00:46:31.782] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:31.782] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:31.782] Browser LOG     [v0] API Request: /api/tasks/697caa20b0376386baeccbd0
+[00:46:31.782] Browser LOG     [v0] Token exists: true
+[00:46:31.782] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:31.782] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:32.167] Browser LOG     [v0] Response status: 200
+[00:46:32.167] Browser LOG     [v0] Response data: {"message":"Task updated successfully","task":{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:01.521000","user_id":"697ca16ed90864e264c61090"}}
+[00:46:32.167] Browser LOG     [v0] Response status: 200
+[00:46:32.167] Browser LOG     [v0] Response data: {"message":"Task updated successfully","task":{"completed":false,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:01.600000","user_id":"697ca16ed90864e264c61090"}}
+[00:46:32.450] Browser LOG     [v0] API Request: /api/tasks/697caa20b0376386baeccbd0
+[00:46:32.450] Browser LOG     [v0] Token exists: true
+[00:46:32.450] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:32.450] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:32.450] Browser LOG     [v0] Response status: 200
+[00:46:32.450] Browser LOG     [v0] Response data: {"message":"Task updated successfully","task":{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:01.846000","user_id":"697ca16ed90864e264c61090"}}
+[00:46:33.609] Browser LOG     [v0] API Request: /api/tasks/697caa20b0376386baeccbd0
+[00:46:33.609] Browser LOG     [v0] Token exists: true
+[00:46:33.609] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:33.609] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:34.064] Browser LOG     [v0] Response status: 200
+[00:46:34.064] Browser LOG     [v0] Response data: {"message":"Task updated successfully","task":{"completed":false,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:03.407000","user_id":"697ca16ed90864e264c61090"}}
+[00:46:34.064] Browser LOG     [v0] API Request: /api/tasks/697caa20b0376386baeccbd0
+[00:46:34.064] Browser LOG     [v0] Token exists: true
+[00:46:34.064] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:34.064] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:34.220] Browser LOG     [v0] Response status: 200
+[00:46:34.220] Browser LOG     [v0] Response data: {"message":"Task updated successfully","task":{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:03.664000","user_id":"697ca16ed90864e264c61090"}}
+[00:46:34.771] Browser LOG     [v0] API Request: /api/tasks/697caa20b0376386baeccbd0
+[00:46:34.771] Browser LOG     [v0] Token exists: true
+[00:46:34.771] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:34.771] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:34.771] Browser LOG     [v0] Response status: 200
+[00:46:34.771] Browser LOG     [v0] Response data: {"message":"Task updated successfully","task":{"completed":false,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:04.163000","user_id":"697ca16ed90864e264c61090"}}
+[00:46:37.101] Browser LOG     [v0] API Request: /api/tasks/697caa20b0376386baeccbd0
+[00:46:37.101] Browser LOG     [v0] Token exists: true
+[00:46:37.101] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:37.101] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:37.724] Browser LOG     [v0] Response status: 200
+[00:46:37.724] Browser LOG     [v0] Response data: {"message":"Task updated successfully","task":{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:07.163000","user_id":"697ca16ed90864e264c61090"}}
+[00:46:40.433] Browser LOG     [v0] API Request: /api/budgets/settings
+[00:46:40.433] Browser LOG     [v0] Token exists: true
+[00:46:40.433] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:40.433] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:40.433] Browser LOG     [v0] API Request: /api/budgets/settings
+[00:46:40.433] Browser LOG     [v0] Token exists: true
+[00:46:40.433] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:40.434] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:40.434] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777709813}
+[00:46:40.765] Browser LOG     [v0] Response status: 500
+[00:46:40.765] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:46:40.765] Browser LOG     [v0] API Request: /api/budgets/items
+[00:46:40.765] Browser LOG     [v0] Token exists: true
+[00:46:40.765] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:40.765] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:40.954] Browser LOG     [v0] Response status: 500
+[00:46:40.954] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:46:40.954] Browser LOG     [v0] API Request: /api/budgets/items
+[00:46:40.954] Browser LOG     [v0] Token exists: true
+[00:46:40.954] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:40.954] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:41.330] Browser LOG     [v0] Response status: 500
+[00:46:41.330] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:46:41.445] Browser LOG     [v0] Response status: 500
+[00:46:41.448] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:46:48.699] Browser LOG     [v0] API Request: /api/budgets/items
+[00:46:48.699] Browser LOG     [v0] Token exists: true
+[00:46:48.699] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:48.699] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:49.056] Browser LOG     [v0] Response status: 500
+[00:46:49.056] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:46:51.712] Browser LOG     [v0] API Request: /api/tasks
+[00:46:51.712] Browser LOG     [v0] Token exists: true
+[00:46:51.712] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:51.712] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:51.712] Browser LOG     [v0] API Request: /api/tasks
+[00:46:51.712] Browser LOG     [v0] Token exists: true
+[00:46:51.712] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:46:51.712] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:46:51.712] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777721140}
+[00:46:52.027] Browser LOG     [v0] Response status: 200
+[00:46:52.027] Browser LOG     [v0] Response data: {"tasks":[{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:07.163000","user_id":"697ca16ed90864e264c61090"}]}
+[00:46:52.273] Browser LOG     [v0] Response status: 200
+[00:46:52.273] Browser LOG     [v0] Response data: {"tasks":[{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:07.163000","user_id":"697ca16ed90864e264c61090"}]}
+[00:48:52.638] Browser LOG     [v0] API Request: /api/budgets/settings
+[00:48:52.638] Browser LOG     [v0] Token exists: true
+[00:48:52.638] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:48:52.638] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:48:52.638] Browser LOG     [v0] API Request: /api/budgets/settings
+[00:48:52.638] Browser LOG     [v0] Token exists: true
+[00:48:52.638] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:48:52.638] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:48:52.638] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/budget-tracker color: rgb(120, 120, 120) color: inherit {"dp":"/tools/budget-tracker","o":"http://localhost:3000/tools/budget-tracker","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777842103}
+[00:48:53.265] Browser LOG     [v0] Response status: 500
+[00:48:53.265] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:48:53.265] Browser LOG     [v0] API Request: /api/budgets/items
+[00:48:53.265] Browser LOG     [v0] Token exists: true
+[00:48:53.265] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:48:53.265] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:48:53.265] Browser LOG     [v0] Response status: 500
+[00:48:53.265] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:48:53.265] Browser LOG     [v0] API Request: /api/budgets/items
+[00:48:53.265] Browser LOG     [v0] Token exists: true
+[00:48:53.265] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:48:53.265] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:48:53.576] Browser LOG     [v0] Response status: 500
+[00:48:53.576] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:48:53.841] Browser LOG     [v0] Response status: 500
+[00:48:53.841] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:49:14.439] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777863906}
+[00:49:17.987] Browser LOG     [v0] API Request: /api/tasks
+[00:49:17.987] Browser LOG     [v0] Token exists: true
+[00:49:17.987] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:49:17.987] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:49:17.987] Browser LOG     [v0] API Request: /api/tasks
+[00:49:17.987] Browser LOG     [v0] Token exists: true
+[00:49:17.987] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:49:17.987] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:49:17.987] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777867449}
+[00:49:18.303] Browser LOG     [v0] Response status: 200
+[00:49:18.303] Browser LOG     [v0] Response data: {"tasks":[{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:07.163000","user_id":"697ca16ed90864e264c61090"}]}
+[00:49:18.627] Browser LOG     [v0] Response status: 200
+[00:49:18.627] Browser LOG     [v0] Response data: {"tasks":[{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:07.163000","user_id":"697ca16ed90864e264c61090"}]}
+[00:49:47.718] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/vendors color: rgb(120, 120, 120) color: inherit {"dp":"/vendors","o":"http://localhost:3000/vendors","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777896898}
+[00:49:50.439] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/patrika color: rgb(120, 120, 120) color: inherit {"dp":"/patrika","o":"http://localhost:3000/patrika","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777899766}
+[00:49:52.071] Browser LOG     [v0] API Request: /api/events
+[00:49:52.071] Browser LOG     [v0] Token exists: true
+[00:49:52.071] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:49:52.071] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:49:52.071] Browser LOG     [v0] API Request: /api/events
+[00:49:52.071] Browser LOG     [v0] Token exists: true
+[00:49:52.071] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:49:52.071] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:49:52.071] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/events color: rgb(120, 120, 120) color: inherit {"dp":"/events","o":"http://localhost:3000/events","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777901531}
+[00:49:52.437] Browser LOG     [v0] Response status: 500
+[00:49:52.437] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:49:52.654] Browser LOG     [v0] Response status: 500
+[00:49:52.654] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:49:53.559] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/vendors color: rgb(120, 120, 120) color: inherit {"dp":"/vendors","o":"http://localhost:3000/vendors","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777902801}
+[00:49:55.596] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/patrika color: rgb(120, 120, 120) color: inherit {"dp":"/patrika","o":"http://localhost:3000/patrika","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777904876}
+[00:49:58.609] Browser LOG     [v0] API Request: /api/events
+[00:49:58.609] Browser LOG     [v0] Token exists: true
+[00:49:58.609] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:49:58.609] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:49:58.609] Browser LOG     [v0] API Request: /api/events
+[00:49:58.609] Browser LOG     [v0] Token exists: true
+[00:49:58.609] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:49:58.609] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:49:58.609] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/events color: rgb(120, 120, 120) color: inherit {"dp":"/events","o":"http://localhost:3000/events","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777908074}
+[00:49:58.925] Browser LOG     [v0] Response status: 500
+[00:49:58.925] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:49:59.233] Browser LOG     [v0] Response status: 500
+[00:49:59.233] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:07.529] Browser LOG     [v0] API Request: /api/events
+[00:50:07.529] Browser LOG     [v0] Token exists: true
+[00:50:07.529] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:07.529] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:07.854] Browser LOG     [v0] Response status: 500
+[00:50:07.854] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:08.713] Browser LOG     [v0] API Request: /api/events
+[00:50:08.713] Browser LOG     [v0] Token exists: true
+[00:50:08.713] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:08.713] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:08.713] Browser LOG     [v0] Response status: 500
+[00:50:08.713] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:09.263] Browser LOG     [v0] API Request: /api/events
+[00:50:09.264] Browser LOG     [v0] Token exists: true
+[00:50:09.264] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:09.264] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:09.884] Browser LOG     [v0] Response status: 500
+[00:50:09.884] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:09.884] Browser LOG     [v0] API Request: /api/events
+[00:50:09.884] Browser LOG     [v0] Token exists: true
+[00:50:09.884] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:09.884] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:09.884] Browser LOG     [v0] Response status: 500
+[00:50:09.884] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:10.061] Browser LOG     [v0] API Request: /api/events
+[00:50:10.061] Browser LOG     [v0] Token exists: true
+[00:50:10.061] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:10.061] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:10.061] Browser LOG     [v0] Response status: 500
+[00:50:10.061] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:10.243] Browser LOG     [v0] API Request: /api/events
+[00:50:10.243] Browser LOG     [v0] Token exists: true
+[00:50:10.243] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:10.243] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:10.564] Browser LOG     [v0] Response status: 500
+[00:50:10.564] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:10.689] Browser LOG     [v0] API Request: /api/events
+[00:50:10.689] Browser LOG     [v0] Token exists: true
+[00:50:10.689] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:10.689] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:10.836] Browser LOG     [v0] Response status: 500
+[00:50:10.836] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:11.051] Browser LOG     [v0] API Request: /api/events
+[00:50:11.051] Browser LOG     [v0] Token exists: true
+[00:50:11.051] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:11.051] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:11.051] Browser LOG     [v0] Response status: 500
+[00:50:11.051] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:11.215] Browser LOG     [v0] API Request: /api/events
+[00:50:11.215] Browser LOG     [v0] Token exists: true
+[00:50:11.215] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:11.215] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:11.595] Browser LOG     [v0] Response status: 500
+[00:50:11.596] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:11.596] Browser LOG     [v0] API Request: /api/events
+[00:50:11.596] Browser LOG     [v0] Token exists: true
+[00:50:11.596] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:11.596] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:11.792] Browser LOG     [v0] Response status: 500
+[00:50:11.792] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:12.008] Browser LOG     [v0] API Request: /api/events
+[00:50:12.008] Browser LOG     [v0] Token exists: true
+[00:50:12.008] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:12.008] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:12.008] Browser LOG     [v0] Response status: 500
+[00:50:12.008] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:12.167] Browser LOG     [v0] API Request: /api/events
+[00:50:12.167] Browser LOG     [v0] Token exists: true
+[00:50:12.167] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:12.167] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:12.479] Browser LOG     [v0] Response status: 500
+[00:50:12.479] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:12.809] Browser LOG     [v0] API Request: /api/events
+[00:50:12.809] Browser LOG     [v0] Token exists: true
+[00:50:12.809] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:12.809] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:13.118] Browser LOG     [v0] Response status: 500
+[00:50:13.118] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:13.385] Browser LOG     [v0] API Request: /api/events
+[00:50:13.386] Browser LOG     [v0] Token exists: true
+[00:50:13.386] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:13.386] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:13.386] Browser LOG     [v0] Response status: 500
+[00:50:13.386] Browser LOG     [v0] Response data: {"details":"string indices must be integers, not 'str'","error":"Internal server error"}
+[00:50:16.378] Browser LOG     [v0] API Request: /api/tasks
+[00:50:16.378] Browser LOG     [v0] Token exists: true
+[00:50:16.378] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:16.378] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:16.378] Browser LOG     [v0] API Request: /api/tasks
+[00:50:16.378] Browser LOG     [v0] Token exists: true
+[00:50:16.378] Browser LOG     [v0] Token value (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6Z
+[00:50:16.378] Browser LOG     [v0] Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2OTc3NzY4NSwianRpIjoiMWIzMGViMjAtZmE4Zi00ZmU1LThhYjEtMjczNmU4MzM3ZGJiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjY5N2NhMTZlZDkwODY0ZTI2NGM2MTA5MCIsIm5iZiI6MTc2OTc3NzY4NSwiY3NyZiI6ImQ4ZjE2Y2VjLTIyOGEtNGMyOC04NDdmLTYxOTNhYjI3Yjk4ZiIsImV4cCI6MTc2OTg2NDA4NX0.IaPHoEEsptca5f_LTN-qzBsblOU8DHS52WyiSU5KlHk","Content-Type":"application/json"}
+[00:50:16.378] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tools/to-do-list color: rgb(120, 120, 120) color: inherit {"dp":"/tools/to-do-list","o":"http://localhost:3000/tools/to-do-list","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1769777925843}
+[00:50:16.694] Browser LOG     [v0] Response status: 200
+[00:50:16.694] Browser LOG     [v0] Response data: {"tasks":[{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:07.163000","user_id":"697ca16ed90864e264c61090"}]}
+[00:50:17.032] Browser LOG     [v0] Response status: 200
+[00:50:17.032] Browser LOG     [v0] Response data: {"tasks":[{"completed":true,"created_at":"2026-01-30T12:54:56.888000","id":"697caa20b0376386baeccbd0","text":"add","updated_at":"2026-01-30T12:55:07.163000","user_id":"697ca16ed90864e264c61090"}]}
