@@ -20,8 +20,7 @@ def get_budget_settings():
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         db = current_app.db
         
@@ -51,8 +50,7 @@ def update_budget_settings():
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         data = request.get_json()
         
@@ -112,8 +110,7 @@ def get_budget_items():
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         db = current_app.db
         
@@ -142,8 +139,7 @@ def create_budget_item():
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         data = request.get_json()
         
@@ -198,8 +194,7 @@ def update_budget_item(item_id):
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         data = request.get_json()
         
@@ -262,8 +257,7 @@ def update_budget_item(item_id):
 def delete_budget_item(item_id):
     """Delete a budget item"""
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         db = current_app.db
         

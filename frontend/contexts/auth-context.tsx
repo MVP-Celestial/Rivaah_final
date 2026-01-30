@@ -14,6 +14,12 @@ interface User {
   email: string;
   name: string;
   role?: string;
+  phone?: string | null;
+  profile_picture?: string | null;
+  location?: string | null;
+  wedding_date?: string | null;
+  partner_name?: string | null;
+  bio?: string | null;
 }
 
 interface AuthContextType {
@@ -31,6 +37,8 @@ interface AuthContextType {
     phone?: string
   ) => Promise<{ success: boolean; error?: string }>;
   logout: () => void;
+  updateUser: (userData: Partial<User>) => void;
+  refreshUser: () => Promise<void>;
 }
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
@@ -121,6 +129,25 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     setUser(null);
   };
 
+  // Update user data locally (after profile update)
+  const updateUser = (userData: Partial<User>) => {
+    setUser((prevUser) => {
+      if (!prevUser) return null;
+      return { ...prevUser, ...userData };
+    });
+  };
+
+  // Refresh user data from server
+  const refreshUser = async () => {
+    const token = localStorage.getItem("auth_token");
+    if (!token) return;
+
+    const response = await authApi.getMe();
+    if (response.data?.user) {
+      setUser(response.data.user);
+    }
+  };
+
   return (
     <AuthContext.Provider
       value={{
@@ -130,6 +157,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         login,
         signup,
         logout,
+        updateUser,
+        refreshUser,
       }}
     >
       {children}

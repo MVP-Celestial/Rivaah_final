@@ -31,8 +31,7 @@ def get_events():
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         db = current_app.db
         
@@ -63,8 +62,7 @@ def create_event():
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         data = request.get_json()
         
@@ -118,8 +116,7 @@ def update_event(event_id):
     }
     """
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         data = request.get_json()
         
@@ -182,8 +179,7 @@ def update_event(event_id):
 def delete_event(event_id):
     """Delete an event"""
     try:
-        identity = get_jwt_identity()
-        user_id = identity['id']
+        user_id = get_jwt_identity()  # This is a string (user's _id)
         
         db = current_app.db
         

@@ -33,6 +33,8 @@ __turbopack_context__.s([
     ()=>budgetsApi,
     "eventsApi",
     ()=>eventsApi,
+    "profileApi",
+    ()=>profileApi,
     "tasksApi",
     ()=>tasksApi,
     "vendorsApi",
@@ -157,6 +159,19 @@ const vendorsApi = {
             body: JSON.stringify(data)
         })
 };
+const profileApi = {
+    getProfile: ()=>request('/api/profile'),
+    updateProfile: (data)=>request('/api/profile', {
+            method: 'PUT',
+            body: JSON.stringify(data)
+        }),
+    updateProfilePicture: (profile_picture)=>request('/api/profile/picture', {
+            method: 'PUT',
+            body: JSON.stringify({
+                profile_picture
+            })
+        })
+};
 }),
 "[project]/frontend/contexts/auth-context.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
@@ -260,6 +275,25 @@ function AuthProvider({ children }) {
         localStorage.removeItem("auth_token");
         setUser(null);
     };
+    // Update user data locally (after profile update)
+    const updateUser = (userData)=>{
+        setUser((prevUser)=>{
+            if (!prevUser) return null;
+            return {
+                ...prevUser,
+                ...userData
+            };
+        });
+    };
+    // Refresh user data from server
+    const refreshUser = async ()=>{
+        const token = localStorage.getItem("auth_token");
+        if (!token) return;
+        const response = await __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$lib$2f$api$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["authApi"].getMe();
+        if (response.data?.user) {
+            setUser(response.data.user);
+        }
+    };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(AuthContext.Provider, {
         value: {
             user,
@@ -267,12 +301,14 @@ function AuthProvider({ children }) {
             isAuthenticated: !!user,
             login,
             signup,
-            logout
+            logout,
+            updateUser,
+            refreshUser
         },
         children: children
     }, void 0, false, {
         fileName: "[project]/frontend/contexts/auth-context.tsx",
-        lineNumber: 125,
+        lineNumber: 152,
         columnNumber: 5
     }, this);
 }

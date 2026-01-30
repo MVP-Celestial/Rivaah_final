@@ -272,3 +272,44 @@ export const vendorsApi = {
       body: JSON.stringify(data),
     }),
 };
+
+// Profile API
+export interface UserProfile {
+  id: string;
+  name: string;
+  email: string;
+  role: string;
+  phone: string | null;
+  profile_picture: string | null;
+  location: string | null;
+  wedding_date: string | null;
+  partner_name: string | null;
+  bio: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export const profileApi = {
+  getProfile: () =>
+    request<{ user: UserProfile }>('/api/profile'),
+
+  updateProfile: (data: {
+    name?: string;
+    phone?: string;
+    profile_picture?: string;
+    location?: string;
+    wedding_date?: string;
+    partner_name?: string;
+    bio?: string;
+  }) =>
+    request<{ message: string; user: UserProfile }>('/api/profile', {
+      method: 'PUT',
+      body: JSON.stringify(data),
+    }),
+
+  updateProfilePicture: (profile_picture: string) =>
+    request<{ message: string; profile_picture: string }>('/api/profile/picture', {
+      method: 'PUT',
+      body: JSON.stringify({ profile_picture }),
+    }),
+};

@@ -55,12 +55,14 @@ from routes.vendors import vendors_bp
 from routes.tasks import tasks_bp
 from routes.events import events_bp
 from routes.budgets import budgets_bp
+from routes.profile import profile_bp
 
 app.register_blueprint(auth_bp, url_prefix='/api/auth')
 app.register_blueprint(vendors_bp, url_prefix='/api/vendors')
 app.register_blueprint(tasks_bp, url_prefix='/api/tasks')
 app.register_blueprint(events_bp, url_prefix='/api/events')
 app.register_blueprint(budgets_bp, url_prefix='/api/budgets')
+app.register_blueprint(profile_bp, url_prefix='/api/profile')
 
 @app.route('/')
 def index():
